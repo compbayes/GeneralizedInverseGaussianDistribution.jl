@@ -9,7 +9,9 @@
 The generalized inverse Gaussian (GIG) distribution for Julia, following the interface of
 [Distributions.jl](https://github.com/JuliaStats/Distributions.jl). The density is
 
-    f(x) = (ψ/χ)^(λ/2) / (2 K_λ(√(χψ))) · x^(λ-1) · exp(-(χ/x + ψx)/2),   x > 0
+```math
+f(x) = \frac{(\psi/\chi)^{\lambda/2}}{2 K_\lambda(\sqrt{\chi\psi})} \, x^{\lambda-1} \exp\left(-\frac{1}{2}\left(\frac{\chi}{x} + \psi x\right)\right), \qquad x > 0
+```
 
 The density, the moments and the random number generator are accurate for all parameter values, including
 `λ` in the hundreds and `χψ` close to zero, where the Bessel function `K_λ` itself overflows. Sampling uses the
