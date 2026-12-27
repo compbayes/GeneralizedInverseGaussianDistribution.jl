@@ -1,0 +1,8 @@
+[deps]
+GeneralizedInverseGaussianDistribution = "902a6d14-cce0-451c-8d82-a4745f0617de"
+HypothesisTests = "09f84164-cd44-5f33-b23f-e6b0d136a0d5"
+RCall = "6f49c342-dc21-5d91-9882-a32aef131414"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[sources]
+GeneralizedInverseGaussianDistribution = {path = "../.."}

@@ -1,0 +1,9 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+GeneralizedInverseGaussianDistribution = "902a6d14-cce0-451c-8d82-a4745f0617de"
+
+[sources]
+GeneralizedInverseGaussianDistribution = {path = ".."}
+
+[compat]
+Documenter = "1"
